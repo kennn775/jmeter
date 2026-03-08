@@ -56,7 +56,7 @@ Kết quả:
 
 Ảnh kết quả:
 
-![Basic Test](basic.png)
+![Basic Test](screenshots/basic.png)
 
 ---
 
@@ -81,7 +81,7 @@ Kết quả:
 
 Ảnh kết quả:
 
-![Heavy Test](heavy.png)
+![Medium Test](screenshots/medium.png)
 
 ---
 
@@ -106,7 +106,7 @@ Kết quả:
 
 Ảnh kết quả:
 
-![Custom Test](heavy.png)
+![Custom Test](screenshots/heavy.png)
 
 ---
 
